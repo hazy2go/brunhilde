@@ -1,0 +1,10 @@
+{
+  "feedMonitors": [],
+  "lastHighProfitAlertTime": 0,
+  "lastAlertProfitPercent": 0,
+  "forwarding": {
+    "sourceChannelId": null,
+    "webhookUrl": null,
+    "enabled": false
+  }
+}

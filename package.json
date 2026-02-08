@@ -1,0 +1,25 @@
+{
+  "name": "brunhilde",
+  "version": "1.0.0",
+  "description": "Brunhilde - DLMM Copy Trading Discord Bot for the Valhalla community",
+  "main": "hilde.js",
+  "scripts": {
+    "start": "node hilde.js",
+    "dev": "node --watch hilde.js"
+  },
+  "dependencies": {
+    "@discordjs/rest": "^2.0.0",
+    "axios": "^1.6.0",
+    "better-sqlite3": "^9.0.0",
+    "chart.js": "^4.0.0",
+    "chartjs-node-canvas": "^4.1.0",
+    "discord-api-types": "^0.37.0",
+    "discord.js": "^14.14.0",
+    "dotenv": "^16.3.0",
+    "openai": "^4.0.0",
+    "sqlite3": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
